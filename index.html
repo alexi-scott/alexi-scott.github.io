@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alexi Scott - Electrical Engineering Portfolio</title>
+<meta name="description" content="Alexi Scott, electrical engineering student at Virginia Tech. Hardware projects, AutoBoat VT, skills and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#16181d,#eef0f3);--soft:light-dark(#5a606b,#a7adb8);--line:light-dark(#e3e5e9,#262b33);--m:#861f41;--m2:light-dark(#861f41,#c4506f);--cu:#c8702a;--card:light-dark(#f6f6f8,#161a21)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+a{color:var(--m2)}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--m);color:#fff}
+nav .w{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;min-height:56px}
+nav b{margin-right:auto;font-weight:800}
+nav a{color:#fff;text-decoration:none;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+</style>
+<nav><div class="w"><b>Alexi Scott</b><a href="#project">Projects</a><a href="#autoboat">AutoBoat</a><a href="#learning">Learning</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:var(--m);color:#fff;padding:36px 0 52px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero p{max-width:34em;color:#f3dfe5;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.facts span{background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btns a{background:#fff;color:var(--m);padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;min-height:44px}
+.btns a.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.board{background:#0f3d2e;border-radius:16px;padding:14px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.board svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero"><div class="w">
+ <div>
+  <h1>I build and debug electronics, one clean signal at a time.</h1>
+  <p>Electrical engineering student at Virginia Tech. I solder boards on the AutoBoat VT team, design small circuits on my own, and I'm looking for a Summer 2027 internship in hardware, testing or power.</p>
+  <div class="facts"><span>Virginia Tech · Class of 2030</span><span>GPA 4.0</span><span>Gillette, NJ</span></div>
+  <div class="btns"><a href="https://www.linkedin.com/in/alexi-scott-1795353a8">LinkedIn</a><a class="o" href="#contact">Contact</a></div>
+ </div>
+ <div class="board" aria-label="Block diagram of the fridge door monitor circuit">
+  <svg viewBox="0 0 560 300" role="img">
+   <title>Fridge door monitor signal chain</title>
+   <g fill="none" stroke="#d9a441" stroke-width="3" stroke-linecap="round">
+    <path d="M118 90H168"/><path d="M262 90H312"/><path d="M406 90H446V170"/>
+    <path d="M359 130V190H262"/><path d="M446 210V246H360"/><path d="M446 210V246H520"/>
+   </g>
+   <g fill="#d9a441"><circle cx="168" cy="90" r="5"/><circle cx="312" cy="90" r="5"/><circle cx="446" cy="246" r="5"/></g>
+   <g font-family="Figtree,sans-serif" text-anchor="middle">
+    <rect x="18" y="58" width="100" height="64" rx="10" fill="#14533e" stroke="#7fc8a9"/>
+    <text x="68" y="86" fill="#fff" font-size="15" font-weight="700">Photocell</text><text x="68" y="106" fill="#bfe3d3" font-size="11">senses light</text>
+    <rect x="168" y="58" width="94" height="64" rx="10" fill="#14533e" stroke="#7fc8a9"/>
+    <text x="215" y="86" fill="#fff" font-size="15" font-weight="700">Divider</text><text x="215" y="106" fill="#bfe3d3" font-size="12">+ filter cap</text>
+    <rect x="312" y="50" width="94" height="80" rx="10" fill="#1d6b52" stroke="#fff"/>
+    <text x="359" y="84" fill="#fff" font-size="15" font-weight="700">LM311</text><text x="359" y="104" fill="#bfe3d3" font-size="12">comparator</text>
+    <rect x="176" y="168" width="86" height="44" rx="10" fill="#14533e" stroke="#7fc8a9" stroke-dasharray="4 3"/>
+    <text x="219" y="195" fill="#fff" font-size="12.5">hysteresis</text>
+    <rect x="398" y="170" width="96" height="44" rx="10" fill="#1d6b52" stroke="#fff"/>
+    <text x="446" y="197" fill="#fff" font-size="14" font-weight="700">Arduino Uno</text>
+    <rect x="300" y="228" width="60" height="36" rx="8" fill="#14533e" stroke="#7fc8a9"/><text x="330" y="251" fill="#fff" font-size="13">LED</text>
+    <rect x="500" y="228" width="48" height="36" rx="8" fill="#14533e" stroke="#7fc8a9"/><text x="524" y="251" fill="#fff" font-size="12">Buzzer</text>
+    <text x="500" y="160" fill="#bfe3d3" font-size="11">1 s debounce</text>
+   </g>
+  </svg>
+ </div>
+</div></header>
+
+<style>
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
+.lead{color:var(--soft);max-width:46em;font-size:17px;margin:0 0 26px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.steps{display:grid;gap:14px}
+.step{background:var(--card);border-radius:14px;padding:18px 20px}
+.step h3{font-size:19px;margin-bottom:4px}
+.step p{margin:0;color:var(--soft)}
+.big{font-size:44px;font-weight:800;color:var(--m2);line-height:1}
+.sig{background:var(--card);border-radius:14px;padding:18px 20px}
+.sig svg{width:100%;height:auto;display:block}
+.sig small{color:var(--soft)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="project"><div class="w">
+ <h2>Light-triggered mini-fridge door monitor</h2>
+ <p class="lead">Personal project, November 2026. A circuit that watches the fridge's interior light to tell whether the door is open, and sounds an alarm if it stays open too long.</p>
+ <div class="two">
+  <div class="steps">
+   <div class="step"><h3>The design</h3><p>A photocell in a voltage divider turns light into a voltage. An LM311 comparator flips its output when that voltage crosses a threshold, and an Arduino Uno times how long the door is open and drives an LED and speaker alarm.</p></div>
+   <div class="step"><h3>The problem</h3><p>On the first build, each open or close produced a burst of flickering readings: <b>200+ false OPEN/CLOSED transitions</b> in a single door cycle, because the light level hovered right at the threshold.</p></div>
+   <div class="step"><h3>The fix</h3><p>I tested one change at a time: positive-feedback hysteresis on the comparator, a filter capacitor on the divider, then a 1-second software debounce. Together they cut the output to <b>one clean transition</b> per door cycle.</p></div>
+  </div>
+  <div class="sig">
+   <div class="big">200+ → 1</div>
+   <p style="margin:6px 0 14px;color:var(--soft)">false transitions per door cycle, before and after the fixes (illustration)</p>
+   <svg viewBox="0 0 400 220" role="img" aria-label="Noisy comparator output before, clean single step after">
+    <g font-family="Figtree,sans-serif" font-size="13" fill="currentColor">
+     <text x="0" y="16">Before</text><text x="0" y="126">After</text>
+    </g>
+    <path id="noisy" fill="none" stroke="#c8702a" stroke-width="2"/>
+    <path d="M0 196H170V146H400" fill="none" stroke="var(--m2)" stroke-width="3"/>
+   </svg>
+   <small>Sketch of the comparator output, not measured data.</small>
+  </div>
+ </div>
+ <!-- Add photos here: the built circuit, the schematic, and an oscilloscope or serial-monitor capture of before/after. -->
+</div></section>
+
+<style>
+.role{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+ul.tick{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+ul.tick li{padding-left:28px;position:relative}
+ul.tick li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:50%;background:var(--cu)}
+.meta{background:var(--card);border-radius:14px;padding:18px 20px;color:var(--soft)}
+.meta b{color:var(--ink)}
+@media(max-width:820px){.role{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="autoboat"><div class="w">
+ <h2>AutoBoat VT, electrical subteam</h2>
+ <p class="lead">Virginia Tech's student team building an autonomous boat. I joined in September 2026.</p>
+ <div class="role">
+  <ul class="tick">
+   <li>Solder and assemble the team's printed circuit boards, applying solder paste and using surface-mount (SMD) and through-hole techniques.</li>
+   <li>Helped with early component placement for the team's analog board in KiCad before handing the layout to an experienced teammate to finish.</li>
+   <li>Work with the electrical subteam on hardware assembly and integration for the boat.</li>
+  </ul>
+  <div class="meta"><b>Tools on the bench:</b> soldering station, solder paste, multimeter, oscilloscope, KiCad. Ware Lab safety-certified.</div>
+ </div>
+</div></section>
+
+<style>
+.bars{display:grid;gap:14px;max-width:760px}
+.bar b{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.bar b span{color:var(--soft);font-weight:400}
+.bar{background:var(--card);border-radius:12px;padding:14px 18px;border-left:6px solid var(--cu)}
+</style>
+<section id="learning"><div class="w">
+ <h2>Learning this winter</h2>
+ <p class="lead">Courses I'm working through alongside my Virginia Tech classes.</p>
+ <div class="bars" id="bars"></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.sk{background:var(--card);border-radius:14px;padding:18px 20px}
+.sk h3{font-size:17px;margin-bottom:6px;color:var(--m2)}
+.sk p{margin:0}
+</style>
+<section><div class="w">
+ <h2>Skills</h2>
+ <p class="lead">Coursework through Spring 2027 includes Introduction to ECE Concepts, Fundamentals of Digital Systems, Computational Engineering, Multivariable Calculus and Linear Algebra.</p>
+ <div class="skills" id="skills"></div>
+</div></section>
+
+<style>
+footer{background:var(--m);color:#fff;padding:44px 0}
+footer h2{font-size:32px;margin-bottom:8px}
+footer p{color:#f3dfe5;margin:4px 0}
+footer a{color:#fff}
+</style>
+<footer id="contact"><div class="w">
+ <h2>Let's talk</h2>
+ <p>Email: <a href="mailto:alexiscott999@gmail.com">alexiscott999@gmail.com</a></p>
+ <p>LinkedIn: <a href="https://www.linkedin.com/in/alexi-scott-1795353a8">linkedin.com/in/alexi-scott-1795353a8</a></p>
+</div></footer>
+
+<script>
+{
+const learn=[["MathWorks Onramps: Simulink, Circuit Simulation, Power Electronics Simulation","Starting now"],["Altium Education: Basic PCB Design","Started"],["Cisco Python Essentials 1","In progress"],["Microsoft Excel (MOS certification prep)","Up next"]];
+document.getElementById('bars').innerHTML=learn.map(([n,s])=>'<div class="bar"><b>'+n+'<span>'+s+'</span></b></div>').join('');
+const skills=[["Hardware","SMD and through-hole soldering, solder paste, circuit analysis, breadboard prototyping"],["Lab","Oscilloscope, function generator, DC power supply, digital multimeter, Analog Discovery 2"],["Software","KiCad (basic), LTspice, Arduino (C/C++), Java, MATLAB, Python (learning)"],["Office","Word, Excel, PowerPoint, Google Workspace · English and conversational Spanish"]];
+document.getElementById('skills').innerHTML=skills.map(([h,t])=>'<div class="sk"><h3>'+h+'</h3><p>'+t+'</p></div>').join('');
+let d='M0 86';let x=0;const r=n=>((Math.sin(n*12.9898)*43758.5453)%1+1)%1;
+for(let i=0;x<400;i++){const dx=x>120&&x<260?3+r(i)*6:20;x+=dx;const y=x<120?86:x<260?(r(i+7)>.5?36:86):36;d+='H'+Math.min(x,400).toFixed(1)+'V'+y}
+document.getElementById('noisy').setAttribute('d',d);
+}
+</script>
+</body>
+</html>
