@@ -98,6 +98,8 @@ figcaption{font-size:14px;color:var(--soft);margin-top:6px}
 .sub{font-size:24px;margin:34px 0 14px}
 .media{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
 .two-up{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:16px}
+.schem{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}
+.schem img{background:#fff;border:1px solid var(--line)}
 @media(max-width:820px){.media,.logs,.two-up{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -118,6 +120,11 @@ figcaption{font-size:14px;color:var(--soft);margin-top:6px}
     <figure><img src="serial-after.png" alt="Serial monitor after the fix: one OPEN and one CLOSED per door cycle, with open duration" loading="lazy"><figcaption>After: one clean OPEN and CLOSED per cycle, with how long the door was open</figcaption></figure>
    </div>
   </div>
+ </div>
+ <h3 class="sub">The circuit</h3>
+ <div class="media schem">
+  <figure><img src="schematic-sensor.svg" alt="Schematic: photocell and 470 kilohm divider with 0.1 microfarad filter cap into the LM311 plus input, 10 kilohm pot setting the threshold on the minus input, 1 megohm hysteresis feedback, and 10 kilohm pull-up on the output to Arduino D2" loading="lazy"><figcaption>Sensor side: photocell divider, LM311 comparator with hysteresis, output to the Arduino</figcaption></figure>
+  <figure><img src="schematic-alarm.svg" alt="Schematic: Arduino D8 through 1 kilohm drives a 2N3904 transistor that switches an 8 ohm speaker with a 47 ohm resistor and 1N4001 flyback diode; D7 drives an LED through 330 ohms" loading="lazy"><figcaption>Alarm side: transistor-driven speaker with a flyback diode, plus the status LED</figcaption></figure>
  </div>
  <h3 class="sub">See it working</h3>
  <div class="media">
