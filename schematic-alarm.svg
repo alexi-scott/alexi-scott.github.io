@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520" width="620" height="520" font-family="Figtree,Helvetica,Arial,sans-serif">
+<title>Speaker driver and LED alarm schematic</title>
+<rect width="620" height="520" rx="16" fill="#ffffff"/>
+<g fill="none" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="200,60 520,60"/>
+<text x="200" y="48" fill="#1f2933" stroke="none" font-size="16" font-weight="700" text-anchor="start">+5 V</text>
+<polyline points="320,60 320,76.0 328,80.0 312,88.0 328,96.0 312,104.0 328,112.0 312,120.0 320,124.0 320,140"/>
+<text x="340" y="105" fill="#861f41" stroke="none" font-size="15" font-weight="700" text-anchor="start">47 Ω</text>
+<rect x="308" y="150" width="24" height="34" fill="#fff"/>
+<polygon points="332,150 356,132 356,202 332,184" fill="#fff"/>
+<polyline points="320,140 320,150"/>
+<polyline points="320,184 320,270"/>
+<text x="368" y="165" fill="#861f41" stroke="none" font-size="15" font-weight="700" text-anchor="start">8 Ω</text>
+<text x="368" y="183" fill="#4a5260" stroke="none" font-size="13" font-weight="500" text-anchor="start">speaker</text>
+<circle cx="320" cy="270" r="4" fill="#1f2933" stroke="none"/>
+<polyline points="460,60 460,150"/>
+<circle cx="460" cy="60" r="4" fill="#1f2933" stroke="none"/>
+<polygon points="446,180 474,180 460,154" fill="#fff"/>
+<polyline points="446,152 474,152"/>
+<polyline points="460,180 460,270 320,270"/>
+<text x="484" y="166" fill="#861f41" stroke="none" font-size="15" font-weight="700" text-anchor="start">1N4001</text>
+<text x="484" y="184" fill="#4a5260" stroke="none" font-size="13" font-weight="500" text-anchor="start">flyback</text>
+<polyline points="320,270 320,300 298,318"/>
+<polyline points="296,302 296,358"/>
+<polyline points="298,342 320,360 320,400"/>
+<polygon points="320,360 311.2,357.9 316.2,351.8" fill="#1f2933" stroke="none"/>
+<polyline points="320,400 320,408"/><polyline points="306,408 334,408"/><polyline points="311,414 329,414"/><polyline points="316,420 324,420"/>
+<circle cx="306" cy="330" r="34"/>
+<text x="352" y="326" fill="#1f2933" stroke="none" font-size="15" font-weight="700" text-anchor="start">2N3904</text>
+<text x="352" y="344" fill="#4a5260" stroke="none" font-size="13" font-weight="500" text-anchor="start">NPN</text>
+<text x="328" y="298" fill="#4a5260" stroke="none" font-size="12" font-weight="500" text-anchor="start">C</text>
+<text x="328" y="392" fill="#4a5260" stroke="none" font-size="12" font-weight="500" text-anchor="start">E</text>
+<text x="262" y="322" fill="#4a5260" stroke="none" font-size="12" font-weight="500" text-anchor="end">B</text>
+<polyline points="120,330 150,330"/>
+<polyline points="150,330 168.0,330 172.5,338 181.5,322 190.5,338 199.5,322 208.5,338 217.5,322 222.0,330 240,330"/>
+<polyline points="240,330 296,330"/>
+<text x="112" y="335" fill="#1f2933" stroke="none" font-size="15" font-weight="700" text-anchor="end">D8</text>
+<text x="195" y="312" fill="#861f41" stroke="none" font-size="15" font-weight="700" text-anchor="middle">1 kΩ</text>
+<polyline points="120,460 150,460"/>
+<polyline points="150,460 168.0,460 172.5,468 181.5,452 190.5,468 199.5,452 208.5,468 217.5,452 222.0,460 240,460"/>
+<polyline points="240,460 300,460"/>
+<polygon points="300,446 300,474 326,460" fill="#fff"/>
+<polyline points="326,446 326,474"/>
+<polyline points="310,440 322,428"/>
+<polygon points="324,426 321.0,434.5 315.5,429.0" fill="#1f2933" stroke="none"/>
+<polyline points="322,440 334,428"/>
+<polygon points="336,426 333.0,434.5 327.5,429.0" fill="#1f2933" stroke="none"/>
+<polyline points="326,460 380,460 380,470"/>
+<polyline points="380,470 380,478"/><polyline points="366,478 394,478"/><polyline points="371,484 389,484"/><polyline points="376,490 384,490"/>
+<text x="112" y="465" fill="#1f2933" stroke="none" font-size="15" font-weight="700" text-anchor="end">D7</text>
+<text x="195" y="442" fill="#861f41" stroke="none" font-size="15" font-weight="700" text-anchor="middle">330 Ω</text>
+<text x="312" y="500" fill="#4a5260" stroke="none" font-size="13" font-weight="500" text-anchor="middle">LED</text>
+</g>
+</svg>
